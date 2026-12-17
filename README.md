@@ -1,3 +1,5 @@
+<img src="icon.png" width="160" alt="Gallus Refit">
+
 # The Gallus Refit: a Long Haul Cruising Smack (1.6.4)
 
 *Gallus Hold Fix 1.6.3 + Gallus Refit Support Patch 1.0.1 by Skeptic043*
